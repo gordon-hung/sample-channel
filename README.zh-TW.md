@@ -1,6 +1,6 @@
-# ghlearning-channel-sample
+# sample-channel
 
-[![.NET](https://github.com/gordon-hung/ghlearning-channel-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-channel-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-channel-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-channel-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-channel-sample)
+[![.NET](https://github.com/gordon-hung/sample-channel/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-channel/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-channel) [![codecov](https://codecov.io/gh/gordon-hung/sample-channel/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-channel)
 
 [English](README.md) | **繁體中文**
 
@@ -30,8 +30,8 @@ HTTP 要求扮演**生產者**：每個要求都會變成一個 `ChannelCommand`
 
 | 專案 | 職責 |
 |---|---|
-| `ChannelSample.AppHost` | Web API、channel、dispatcher、SQLite repository 與 OpenTelemetry 設定。 |
-| `ChannelSample.AppHost.UnitTest` | channel、dispatcher、repository（記憶體內 SQLite）、序號產生器與 controller 的單元測試。 |
+| `SampleChannel.AppHost` | Web API、channel、dispatcher、SQLite repository 與 OpenTelemetry 設定。 |
+| `SampleChannel.AppHost.UnitTest` | channel、dispatcher、repository（記憶體內 SQLite）、序號產生器與 controller 的單元測試。 |
 
 ## API
 
@@ -59,10 +59,10 @@ HTTP 要求扮演**生產者**：每個要求都會變成一個 `ChannelCommand`
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project ChannelSample.AppHost
+dotnet run --project SampleChannel.AppHost
 ```
 
-在 Development 環境開啟 `/swagger` 試用 API，或使用 `ChannelSample.AppHost/ChannelSample.AppHost.http`。
+在 Development 環境開啟 `/swagger` 試用 API，或使用 `SampleChannel.AppHost/SampleChannel.AppHost.http`。
 
 ## 給 AI 代理
 

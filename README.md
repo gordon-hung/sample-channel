@@ -1,6 +1,6 @@
-# ghlearning-channel-sample
+# sample-channel
 
-[![.NET](https://github.com/gordon-hung/ghlearning-channel-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-channel-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-channel-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-channel-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-channel-sample)
+[![.NET](https://github.com/gordon-hung/sample-channel/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-channel/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-channel) [![codecov](https://codecov.io/gh/gordon-hung/sample-channel/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-channel)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -30,8 +30,8 @@ HTTP requests act as **producers**: each request becomes a `ChannelCommand` writ
 
 | Project | Responsibility |
 |---|---|
-| `ChannelSample.AppHost` | Web API, channels, dispatcher, SQLite repository and OpenTelemetry setup. |
-| `ChannelSample.AppHost.UnitTest` | Unit tests for the channels, dispatcher, repository (in-memory SQLite), sequence generator and controllers. |
+| `SampleChannel.AppHost` | Web API, channels, dispatcher, SQLite repository and OpenTelemetry setup. |
+| `SampleChannel.AppHost.UnitTest` | Unit tests for the channels, dispatcher, repository (in-memory SQLite), sequence generator and controllers. |
 
 ## API
 
@@ -59,10 +59,10 @@ Prerequisite: [.NET 11 SDK](https://dotnet.microsoft.com/download).
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project ChannelSample.AppHost
+dotnet run --project SampleChannel.AppHost
 ```
 
-In Development, open `/swagger` to try the API, or use `ChannelSample.AppHost/ChannelSample.AppHost.http`.
+In Development, open `/swagger` to try the API, or use `SampleChannel.AppHost/SampleChannel.AppHost.http`.
 
 ## For AI agents
 

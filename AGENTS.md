@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-channel-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-channel**.
 
 ## Read the README first
 
@@ -15,12 +15,12 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-channel-sample`
-- Solution: `ChannelSample.sln`
+- GitHub: `gordon-hung/sample-channel`
+- Solution: `SampleChannel.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Projects:
-  - `ChannelSample.AppHost.UnitTest/ChannelSample.AppHost.UnitTest.csproj` (tests)
-  - `ChannelSample.AppHost/ChannelSample.AppHost.csproj` (web)
+  - `SampleChannel.AppHost.UnitTest/SampleChannel.AppHost.UnitTest.csproj` (tests)
+  - `SampleChannel.AppHost/SampleChannel.AppHost.csproj` (web)
 
 ## Build and test
 
