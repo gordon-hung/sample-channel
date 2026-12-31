@@ -115,4 +115,4 @@ app.MapHealthChecks("/healthz", new HealthCheckOptions
     Predicate = _ => true
 });
 
-app.Run();
+await app.RunAsync().ConfigureAwait(false);
