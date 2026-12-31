@@ -109,6 +109,7 @@ public class ChannelTests
 		await channel.PrepareAsync();
 
 		await TestHelpers.WaitUntilAsync(() => disposed, TimeSpan.FromSeconds(5));
+		Assert.True(disposed);
 	}
 
 	[Fact]
