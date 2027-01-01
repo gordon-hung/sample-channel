@@ -24,6 +24,8 @@ HTTP 要求扮演**生產者**：每個要求都會變成一個 `ChannelCommand`
 | 單一 channel | `Channels/SingleChannel` | 所有要求共用一個 singleton channel 與一個消費者。 |
 | 多個 channel | `Dispatchers/MultipleDispatcher` + `Channels/MultipleChannel` | 每個 application key 一個 channel，需要時才建立。每個 channel 會倒數 `ChannelSettings:Expiry` 秒，閒置到期時自行釋放；每個新要求都會延長期限。 |
 
+兩種 channel 都繼承 `Channels/CommandChannel`，由它建立 channel、執行背景消費者並釋放資源；`MultipleChannel` 只加上倒數功能。
+
 `SequenceGeneratorUtil` 依 application 為每個指令產生遞增序號，`ChannelRepo` 則把指令寫入 `message` 資料表。
 
 ## 專案結構

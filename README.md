@@ -24,6 +24,8 @@ HTTP requests act as **producers**: each request becomes a `ChannelCommand` writ
 | Single channel | `Channels/SingleChannel` | One singleton channel and one consumer for every request. |
 | Multiple channels | `Dispatchers/MultipleDispatcher` + `Channels/MultipleChannel` | One channel per application key, created on demand. Each channel counts down `ChannelSettings:Expiry` seconds and disposes itself when idle; every new request extends the expiry. |
 
+Both channels derive from `Channels/CommandChannel`, which creates the channel, runs the background consumer and releases the resources. `MultipleChannel` only adds the countdown.
+
 `SequenceGeneratorUtil` gives every command an increasing sequence number per application, and `ChannelRepo` writes the commands to the `message` table.
 
 ## Project structure

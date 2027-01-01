@@ -45,6 +45,7 @@ CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/d
 ## Project notes
 
 - `MultipleDispatcher`, `MultipleChannel`, `ChannelRepo` and `SequenceGeneratorUtil` are `internal`; the test project sees them through `InternalsVisibleTo` in the csproj.
+- `CommandChannel` holds the consumer and the dispose pattern that both channels share; keep what is specific to a pattern (the countdown of `MultipleChannel`) in its own class.
 - Channels process commands on a background task with a one-second delay. Tests poll with `TestHelpers.WaitUntilAsync` instead of fixed sleeps; keep it that way to avoid flaky tests.
 - `ChannelRepo` tests use an in-memory SQLite connection (`Data Source=:memory:`); never point tests at a file database.
 - OpenTelemetry packages that only ship prereleases (Prometheus exporter, EF Core / gRPC instrumentation) are on their latest beta on purpose.
